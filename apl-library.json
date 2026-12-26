@@ -1,0 +1,20 @@
+{
+  "name": "reclaim_python_sdk",
+  "package": "reclaim-python-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة reclaim_python_sdk للغة APL",
+  "description": "مكتبة reclaim_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة reclaim_python_sdk.",
+  "entry": "reclaim_python_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reclaim-python-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reclaim_python_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reclaim_python_sdk"
+}
