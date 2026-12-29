@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة reclaim_python_sdk للغة APL
 
 مكتبة reclaim_python_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `reclaim_python_sdk`.
